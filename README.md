@@ -1,74 +1,31 @@
-# 🚀 Startup Landing Page
+# Startup Landing Page 🚀
 
-A modern and responsive startup landing page inspired by a clean Figma design and built using HTML & CSS.
-
----
+A modern and responsive startup landing page inspired by a clean Figma design, featuring a custom theme switcher.
 
 ## ✨ Features
-
-- Responsive Design for all devices
-- Modern and Clean UI
-- Smooth Layout Structure
-- Reusable Components
-- Figma to Frontend Conversion
-
----
+- **Dynamic Dark/Light Mode:** Seamless theme switching using JS.
+- **Responsive Design:** Fully optimized for all screen sizes.
+- **Modern UI:** Based on professional Figma design.
+- **Clean Code:** Built with CSS Variables for easy maintenance.
 
 ## 🛠️ Technologies Used
-
 - HTML5
-- CSS3
-- Flexbox
-- CSS Grid
+- CSS3 (Flexbox, Grid, Custom Properties)
+- JavaScript (DOM Manipulation)
 
----
-
-## 📸 Preview
-
-https://www.figma.com/design/kiP08lOk3FzDVQLSGoYKtS/Figma-startup-landing-page-dark-(Community)?node-id=0-3517&t=74tML5kr3bkw41j8-0
-
----
-
-## 🔗 Live Demo
-
-👉 https://nadaelkeleny.github.io/startup-landing-page/
-
----
+## 📸 Preview & Design
+- **Original Figma Design:** [Link to Figma]
+- **Live Demo:** 👉 https://nadaelkeleny.github.io/startup-landing-page/
 
 ## 📂 Repository
-
 👉 https://github.com/nadaelkeleny/startup-landing-page.git
 
----
-
-## 📁 Project Structure
-
-```bash
-startup-landing-page/
-│
-├── index.html
-├── style.css
-├── images/
-└── README.md
-```
-
----
-
-## 🎯 Purpose
-
-This project was created to practice converting Figma designs into responsive frontend websites while improving layout and styling skills.
-
----
+## 🎯 What I Learned
+Through this project, I mastered:
+1. Managing global styles using **CSS Variables**.
+2. Implementing logic to toggle UI themes with **JavaScript**.
+3. Converting complex Figma layouts into a mobile-first responsive structure.
 
 ## 👩‍💻 Author
-
-**Nada Elkeleny**
-
-- GitHub: https://github.com/nadaelkeleny
-- LinkedIn: https://www.linkedin.com/in/nada-elkeleny-a3aa6131b
-
----
-
-## ⭐ Support
-
-If you like this project, give it a star ⭐
+Nada Elkeleny
+[LinkedIn](https://www.linkedin.com/in/nada-elkeleny-a3aa6131b) | [GitHub](https://github.com/nadaelkeleny)
