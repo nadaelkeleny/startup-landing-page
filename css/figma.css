@@ -1,9 +1,42 @@
 /* start variables  */
-:root{
-    --main-color:#4452fe;
-    --sec-color:#02e4c0;
-    --padding:100px;
+:root {
+    --main-color: #4452fe;
+    --sec-color: #02e4c0;
+    --padding: 100px;
+    --bg-color: #000000;
+    --text-color: #ffffff; 
+    --n:#181818;
+     --overlay-color: rgba(0, 0, 0, 0.4); 
 }
+
+
+[data-theme="light"] {
+    --bg-color: #ffffff;  
+    --text-color: #000000; 
+    --n:#e9e7e7;
+    --overlay-color: rgba(255, 255, 255, 0);
+}
+
+
+.theme-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid var(--text-color);
+    background-color: var(--text-color);
+    color: var(--bg-color);
+    cursor: pointer;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
 /* end variables  */
 /* start components  */
 .main-heading{
@@ -13,7 +46,7 @@
     font-weight: normal;
     text-transform: uppercase;
     margin-bottom: 50px;
-    color: white;
+    color: var(--text-color);
 }
 .main-heading p{
     width: 550px;
@@ -21,7 +54,7 @@
     max-width: 100%;
     line-height: 1.5;
     font-size: 13px;
-    color: white;
+    color: var(--text-color);
 }
 /* end components  */
 /* start global rules  */
@@ -73,7 +106,7 @@ header{
     width: 100%;
     left: 0;
     top: 0;
-    background-color: black;
+    background-color: var(--bg-color);
     z-index: 1;
 }
 header .container{
@@ -92,9 +125,10 @@ header nav{
     align-items: center;
 }
 header nav .toggle-menu{
-    color: white;
+    color: var(--text-color);
     font-size: 22px;
 }
+
 @media (min-width:768px) {
     header nav .toggle-menu{
         display: none;
@@ -140,7 +174,7 @@ header nav .toggle-menu + ul li a{
 }
 header nav ul li a{
     display: block;
-    color: white;
+    color: var(--text-color);
     text-decoration: none;
     padding: 10px 20px;
     transition: 0.3s;
@@ -152,9 +186,9 @@ header .container .login{
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    color: white;
-    background-color: black;
-    border: 1px solid white;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    border: 1px solid var(--text-color);
     padding: 10px 20px;
     font-size: smaller;
     margin-left: auto;
@@ -168,7 +202,7 @@ header .container .login:hover{
 /* start landing  */
 .landing{
     height: 230vh;
-    background-color: black;
+    background-color: var(--bg-color);
     background-image: url(../images/screens.png);
     background-repeat: no-repeat;
     background-position: center bottom;
@@ -180,14 +214,14 @@ header .container .login:hover{
     top: 0;
     width: 100%;
     height: 100%;
-    background-color: rgb(0 0 0 /40%);
+    background-color: var(--overlay-color);
 }
 .landing .intro-text{
     position: absolute;
     top: 58px;
     left: 50%;
     transform: translateX(-50%);
-    color: white;
+    color:var(--text-color);
     margin-top: 30px;
 }
 .landing .intro-text h1{
@@ -215,16 +249,20 @@ header .container .login:hover{
     width: 180px;
     cursor: pointer;
 }
+.landing .buttons button:hover{
+    background-color: var(--sec-color);
+}
 .landing .buttons .button1{
-    color: white;
+    color: var(--text-color);
     background-color: var(--main-color);
     padding: 10px 30px;
     
     margin-right: 20px;
 }
+
 .landing .buttons .button2{
-    color: white;
-    border: 1px solid white;
+    color:var(--text-color);
+    border: 1px solid var(--text-color);
     padding: 10px 30px;
     background-color: transparent;
 }
@@ -248,7 +286,7 @@ header .container .login:hover{
     .landing .buttons .button1{
         margin-bottom: 10px;
         padding: 10px 30px;
-        border: 1px solid white;
+        border: 1px solid var(--text-color);
     }
     .landing .buttons .button2{
         padding: 10px 30px;
@@ -257,10 +295,10 @@ header .container .login:hover{
 /* end landing  */
 /* start features */
 .features{
-    background-color: black;
+    background-color: var(--bg-color);
     padding-top: var(--padding);
     padding-bottom: var(--padding);
-    color: white;
+    color: var(--text-color);
 }
 .features .container .features-container{
     display: flex;
@@ -332,17 +370,13 @@ position: relative;
     }
    
     }
-    @media (max-width: 767px) {
-    .features .container .features-container .image .ima2 {
-        
-    }
-}
+ 
 /* end features */ 
 /* start contents  */
 .content{
     padding-bottom: var(--padding);
     padding-top: var(--padding);
-    background-color: black;
+    background-color: var(--bg-color);
 }
 .content .container .content-container{
     display: flex;
@@ -352,7 +386,7 @@ position: relative;
     flex-shrink: 0;
 }
 .content .container .content-container .con-box{
-    background-color: white;
+    background-color: var(--text-color);
     width: 45%;
     height: 100%;
     display: flex;
@@ -374,7 +408,7 @@ position: relative;
     display: flex;
     align-items: center;
     flex-direction: column;
-    
+    color: var(--bg-color);
 }
 .content .container .content-container .con-box .heading h4{
     margin-top: 50px;
@@ -394,8 +428,11 @@ position: relative;
     margin-bottom: 50px;
     padding: 30px 20px;
     background-color: var(--main-color);
-    color: white;
+    color: var(--text-color);
     text-align: center;
+}
+.content .container .content-container .con-box button:hover{
+    background-color: var(--sec-color);
 }
 @media (max-width:993px){
     .content .container .content-container{
@@ -407,7 +444,7 @@ position: relative;
         width: 100%;
     }
     .content .container .content-container .con-box{
-        background-color: white;
+        background-color: var(--text-color);
         width: 100%;
         height: 100%;
         display: flex;
@@ -418,10 +455,10 @@ position: relative;
 /* end contents  */
 /* start gallery  */
 .gallery{
-    background-color: black;
+    background-color:var(--bg-color);
     padding-top: var(--padding);
     padding-bottom: var(--padding);
-    color: white;
+    color: var(--text-color);
 }
 .gallery .container .photos .photos-container{
    display: flex;
@@ -443,9 +480,9 @@ position: relative;
 }
 .gallery .container .gallery-button button{
         padding: 10px 30px;
-    background: black;
-    color: white;
-    border: 1px solid white;
+    background: var(--bg-color);
+    color: var(--text-color);
+    border: 1px solid var(--text-color);
     cursor: pointer;
 }
 .gallery .container .gallery-button button:hover{
@@ -463,10 +500,10 @@ position: relative;
 /*end  gallery  */
 /* start partners  */
 .partners{
-    background-color: black;
+    background-color: var(--bg-color);
     padding-top: var(--padding);
     padding-bottom: var(--padding);
-    color: white;
+    color: var(--text-color);
 }
 .partners .container .icons .icons-container{
     display: grid;
@@ -489,9 +526,9 @@ position: relative;
 }
 .partners .container .par-button button{
         padding: 10px 30px;
-    background: black;
-    color: white;
-    border: 1px solid white;
+    background: var(--bg-color);
+    color: var(--text-color);
+    border: 1px solid var(--text-color);
     cursor: pointer;
 }
 .partners .container .par-button button:hover{
@@ -500,10 +537,10 @@ position: relative;
 /* end partners  */
 /* start testimonials  */
 .testimonials{
-    background-color: black;
+    background-color: var(--bg-color);
     padding-top: var(--padding);
     padding-bottom: var(--padding);
-    color: white;
+    color: var(--text-color);
 }
 .testimonials .container .test-container{
     display: grid;
@@ -511,7 +548,7 @@ position: relative;
     gap: 20px;
 }
 .testimonials .container .test-container .box{
-    border: 1px solid white;
+    border: 1px solid var(--text-color);
     padding: 50px;
     border-radius: 10px;
 }
@@ -542,14 +579,14 @@ position: relative;
 /* end testimonials  */
 /* start open  */
 .open{
-    background-color: black;
+    background-color: var(--bg-color);
     padding-top: var(--padding);
     padding-bottom: var(--padding);
-    color: white;
+    color:var(--text-color);
 }
 .open .container .open-container{
     display: flex;
-    background: #181818;
+    background: var(--n);
     border-radius: 10px;
     overflow: hidden;
 }
@@ -563,13 +600,17 @@ position: relative;
     width: 70%;
     line-height: 1.5;
     align-self: center;
+    color: var(--text-color);
 }
 .open .container .open-container .text button{
     width: fit-content;
     align-self: center;
     padding: 11px 30px;
     background-color: var(--main-color);
-    color: white;
+    color: var(--text-color);
+}
+.open .container .open-container .text button:hover{
+    background-color: var(--sec-color);
 }
 .open .container .open-container img{
     position: relative;
@@ -598,10 +639,10 @@ position: relative;
 /* end open  */
 /* start footer  */
 .footer{
-    background-color: black;
+    background-color: var(--bg-color);
     padding-top: var(--padding);
     padding-bottom: var(--padding);
-    color: white;
+    color: var(--text-color);
 }
 .footer .container .footer-container{
     display: grid;

@@ -335,6 +335,29 @@ goal for the month and year.</p>
                 </div>
              </div>
             <!-- end footer  -->
+            
+    <button id="theme-toggle" class="theme-btn">
+        <i id="theme-icon" class="fas fa-sun"></i>
+    </button>
+
+    
+    <script>
+        const toggleBtn = document.getElementById('theme-toggle');
+        const themeIcon = document.getElementById('theme-icon');
+        const body = document.body;
+
+        toggleBtn.addEventListener('click', () => {
+           
+            if (body.getAttribute('data-theme') === 'light') {
+                body.removeAttribute('data-theme');
+                themeIcon.className = 'fas fa-sun'; 
+            } else {
+                
+                body.setAttribute('data-theme', 'light');
+                themeIcon.className = 'fas fa-moon'; 
+            }
+        });
+    </script>
 
 </body>
 </html>
